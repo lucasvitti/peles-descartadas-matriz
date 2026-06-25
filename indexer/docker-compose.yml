@@ -1,0 +1,12 @@
+services:
+  kombucha-indexer:
+    build: .
+    container_name: kombucha-indexer
+    restart: unless-stopped
+    volumes:
+      - /var/www/kombucha.lucas.mat.br/photos:/photos:ro
+      - ./data:/data
+    environment:
+      - PHOTOS_DIR=/photos
+      - DB_PATH=/data/kombucha.db
+      - INTERVAL_SECONDS=60

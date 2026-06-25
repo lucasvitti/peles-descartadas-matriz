@@ -1,0 +1,40 @@
+# --- Local config copies (use *.example as templates) ---
+# Created by `cp config.ini.example config.ini` per machine; keep out of git
+# so machine-specific paths / values never get pushed by accident.
+pi/config.ini
+
+# --- Runtime state ---
+# SQLite db + JSON outputs land here when running the indexer container locally.
+indexer/data/
+
+# Captures + per-day JSON shouldn't be committed (the VPS holds the archive).
+photos/
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local admin helpers
+admin/markers/                # output of generate_markers.py
+markers/markers/
+
+# Logs / backups
+*.log
+*.bak
+backups/

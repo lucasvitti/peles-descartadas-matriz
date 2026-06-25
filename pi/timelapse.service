@@ -1,0 +1,14 @@
+[Unit]
+Description=Raspberry Pi timelapse capture
+After=network.target
+
+[Service]
+Type=simple
+User=lucasvitti
+WorkingDirectory=/home/lucasvitti/timelapse-cam
+ExecStart=/usr/bin/python3 /home/lucasvitti/timelapse-cam/timelapse.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peles Descartadas: Matriz — lucas.mat.br</title>
+
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="description" content="Peles Descartadas: Matriz — um experimento entre fermentação e aprendizado de máquina. Um SCOBY vivo monitorado por sensores; seus dados treinam um modelo minúsculo, hiperespecializado em uma kombucha específica.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="lucas.mat.br">
+  <meta property="og:title" content="Peles Descartadas: Matriz — um experimento entre fermentação e aprendizado de máquina">
+  <meta property="og:description" content="Um modelo computacional treinado em uma única kombucha. Quando ela for descartada, o modelo é o que sobra.">
+  <meta property="og:image" content="https://kombucha.lucas.mat.br/logo.png">
+  <meta property="og:image:width" content="1402">
+  <meta property="og:image:height" content="1122">
+  <meta property="og:image:alt" content="Ilustração de uma SCOBY de kombucha">
+  <meta property="og:url" content="https://kombucha.lucas.mat.br/">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Peles Descartadas: Matriz — fermentação + aprendizado de máquina">
+  <meta name="twitter:description" content="Um modelo computacional treinado em uma única kombucha. Quando ela for descartada, o modelo é o que sobra.">
+  <meta name="twitter:image" content="https://kombucha.lucas.mat.br/logo.png">
+</head>
+<body>
+  <header class="topshelf">
+    <nav class="topbar">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/favicon.png" alt="">
+        <span>Peles Descartadas: Matriz</span>
+      </a>
+      <div class="topbar-right">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang="pt-BR">PT</button>
+          <button class="lang-btn" type="button" data-lang="en-US">EN</button>
+        </div>
+        <a class="ext" href="https://lucas.mat.br/">lucas.mat.br</a>
+      </div>
+    </nav>
+    <nav class="tabs" role="tablist">
+      <button class="tab" type="button" data-view="project" data-i18n="tabProject" role="tab"></button>
+      <button class="tab" type="button" data-view="table"   data-i18n="tabTable"   role="tab"></button>
+      <button class="tab" type="button" data-view="map"     data-i18n="tabMap"     role="tab"></button>
+    </nav>
+  </header>
+
+  <main class="page">
+
+    <!-- ─── Project view (default landing) ─── -->
+    <div class="view" data-view="project">
+      <!-- PT-BR -->
+      <article class="project" data-lang="pt-BR">
+        <header class="project-hero">
+          <h1>Peles Descartadas: Matriz</h1>
+          <p class="project-eyebrow">um experimento entre fermentação e aprendizado de máquina</p>
+          <p class="project-tagline">Um modelo computacional treinado em uma única kombucha. Quando ela for descartada, o modelo é o que sobra.</p>
+        </header>
+
+        <section class="project-intro">
+          <p><em>Peles Descartadas: Matriz</em> é um experimento na fronteira entre biologia, arte e aprendizado de máquina. Um SCOBY vivo é mantido em casa, alimentado com chá, e monitorado por sensores que registram pH, peso, espessura e temperatura ao longo de semanas. Esses dados — extraídos de um único organismo — são o corpus de treino de um modelo computacional minúsculo. O resultado: um modelo hiperespecializado em uma kombucha específica. Inútil para qualquer outra finalidade. Belo desperdício.</p>
+        </section>
+
+        <section class="project-section">
+          <h2>Sobre o projeto</h2>
+
+          <h3>Origem</h3>
+          <p>O projeto nasce em diálogo direto com <em>Peles Descartadas</em>, obra-instalação de Guto que apresenta peles de kombucha curtidas presas a chapas metálicas perfuradas — denúncia, em matéria orgânica, do descarte do trabalhador industrial pela máquina. <em>Matriz</em> avança um passo dessa denúncia: do plano industrial para o plano cognitivo. Se a primeira camada da obra é o operário trocado pela máquina, a próxima é o trabalho humano trocado pelo modelo — e os dados que alimentam esse modelo extraídos, como chá, do corpo que ainda fermenta.</p>
+
+          <h3>O experimento</h3>
+          <p>Um pote de vidro com kombucha em fermentação. Quatro sensores ligados a um Arduino: pH (a acidificação como narrativa química), peso (gramas de organismo se acumulando), altura (camadas de celulose visíveis), temperatura (saúde da colônia). A cada N minutos, um vetor de quatro números é registrado. Em uma semana, alguns milhares de amostras formam um corpus pequeno mas honesto. Um modelo simples aprende a prever a próxima medição com base no histórico. À medida que a colônia cresce, o modelo aprende a falar dela — e só dela.</p>
+
+          <h3>O fechamento</h3>
+          <p>No fim do ciclo, a kombucha é desidratada e entra para a série <em>Peles Descartadas</em>: presa em chapa metálica, na parede. O modelo, esse, é exportado para um pendrive. Etiqueta: <em>checkpoint — última testemunha que sobrou da kombucha de [data] a [data]</em>. O que o sistema preserva quando o corpo orgânico já foi para o lixo. Um embalsamamento digital. O sistema mata a fonte e fica com o registro.</p>
+        </section>
+
+        <section class="project-section project-manifesto">
+          <h2>Manifesto</h2>
+          <p>Para manter uma kombucha viva, é preciso manutenção por chá. Para que um sistema de inteligência artificial funcione, é preciso dados como manutenção. A bactéria vai criando o SCOBY em camadas de celulose; os dados vão criando as camadas dos modelos. O paralelo é literal.</p>
+          <p>Mas há um contraste que importa, e que esse projeto quer tornar visível: a direção da nutrição. A kombucha alimenta quem cuida dela — devolve em chá. O modelo se alimenta de quem o usa — devolve em produtividade que, na ponta, descarta o próprio fornecedor de dados. Um vai da terra ao corpo. O outro vai do corpo à máquina.</p>
+          <p>Esse projeto não treina um modelo grande, útil, comercializável. Treina o oposto: um modelo cuja única fonte de verdade é uma colônia de bactérias e leveduras em um pote de vidro. Nada além disso. Um corpus de uma kombucha. Um aprendizado que não escala. Um checkpoint que, mesmo salvo, não é propriedade de ninguém.</p>
+          <p class="project-emphasis">A obra é sobre o que a gente extrai do que está vivo, e o que sobra quando a vida vai embora.</p>
+        </section>
+
+        <section class="project-section project-spec">
+          <h2>Como acompanhar</h2>
+          <dl>
+            <dt>Câmera</dt>
+            <dd>Raspberry Pi 3B + Camera Module v2 (IMX219, 8&nbsp;MP). Captura a cada 10 minutos.</dd>
+            <dt>Iluminação</dt>
+            <dd>Lâmpada AC chaveada por relé (módulo JQC-3FF-SD-Z, acionado por GPIO 4). Acende só durante a captura — entre uma foto e outra, a SCOBY fica no escuro.</dd>
+            <dt>Análise atual</dt>
+            <dd>Cor média RGB de cada imagem, computada por um indexador Python rodando em Docker no VPS, armazenada em SQLite e servida aqui em tempo real.</dd>
+            <dt>Em desenvolvimento</dt>
+            <dd>Temperatura (DS18B20), microfone eletreto para captação das bolhas de fermentação, eletrodos de grafite + INA128 + ADS1115 para o sinal bioelétrico.</dd>
+            <dt>Sonificação (planejada)</dt>
+            <dd>SuperCollider em renderização noturna (NRT), transformando o sinal bioelétrico do dia em uma composição ambient publicada aqui ao lado das fotos.</dd>
+            <dt>Modelo</dt>
+            <dd>Arquitetura pequena, treino contínuo no próprio corpus desta kombucha, sem nuvem.</dd>
+            <dt>Código</dt>
+            <dd>Aberto em <a href="https://github.com/lucasvitti/peles-descartadas-matriz" target="_blank" rel="noopener">github.com/lucasvitti/peles-descartadas-matriz</a>.</dd>
+          </dl>
+        </section>
+
+        <section class="project-section project-refs">
+          <h2>Referências</h2>
+          <p>Projeto <a href="https://www.behance.net/gallery/213203297/Zoogleia" target="_blank" rel="noopener">Zoogleia</a> — referência conceitual e fonte de inspiração para este trabalho.</p>
+        </section>
+
+        <section class="project-section project-credits">
+          <h2>Créditos</h2>
+          <p>Conceito e curadoria artística: <strong>Augusto Batista (Guto)</strong></p>
+          <p>Engenharia e dados: <strong>Lucas Vitti</strong> (<a href="https://www.lucas.mat.br" target="_blank" rel="noopener">www.lucas.mat.br</a>)</p>
+        </section>
+      </article>
+
+      <!-- EN-US -->
+      <article class="project" data-lang="en-US" hidden>
+        <header class="project-hero">
+          <h1>Peles Descartadas: Matrix</h1>
+          <p class="project-eyebrow">an experiment between fermentation and machine learning</p>
+          <p class="project-tagline">A computational model trained on a single kombucha. When it is discarded, the model is what remains.</p>
+        </header>
+
+        <section class="project-intro">
+          <p><em>Peles Descartadas: Matrix</em> is an experiment at the frontier of biology, art, and machine learning. A living SCOBY is kept at home, fed tea, and monitored by sensors that record pH, weight, thickness, and temperature over weeks. This data — extracted from a single organism — is the training corpus of a tiny computational model. The result: a model hyperspecialized in one specific kombucha. Useless for any other purpose. A beautiful waste.</p>
+        </section>
+
+        <section class="project-section">
+          <h2>About the project</h2>
+
+          <h3>Origin</h3>
+          <p>The project arises in direct dialogue with <em>Peles Descartadas</em> (Discarded Skins), an installation by Guto that presents cured kombucha skins fixed to perforated metal sheets — a denunciation, in organic matter, of the industrial worker's discarding by the machine. <em>Matrix</em> extends this denunciation one step further: from the industrial plane to the cognitive plane. If the work's first layer is the worker replaced by the machine, the next is human labor replaced by the model — and the data that feeds this model extracted, like tea, from a body still fermenting.</p>
+
+          <h3>The experiment</h3>
+          <p>A glass jar with fermenting kombucha. Four sensors connected to an Arduino: pH (acidification as chemical narrative), weight (grams of organism accumulating), height (visible cellulose layers), temperature (the colony's health). Every N minutes, a vector of four numbers is recorded. In a week, a few thousand samples form a small but honest corpus. A simple model learns to predict the next measurement from history. As the colony grows, the model learns to speak of it — and only of it.</p>
+
+          <h3>The closing</h3>
+          <p>At the cycle's end, the kombucha is dehydrated and joins the <em>Peles Descartadas</em> series: fixed to a metal sheet, on the wall. The model, on the other hand, is exported to a flash drive. Label: <em>checkpoint — last witness remaining of the kombucha from [date] to [date]</em>. What the system preserves when the organic body has gone to the trash. A digital embalming. The system kills the source and keeps the record.</p>
+        </section>
+
+        <section class="project-section project-manifesto">
+          <h2>Manifesto</h2>
+          <p>To keep a kombucha alive, you need tea as maintenance. For an artificial intelligence system to function, you need data as maintenance. Bacteria build the SCOBY in cellulose layers; data builds the model's layers. The parallel is literal.</p>
+          <p>But there is a contrast that matters, and that this project wants to make visible: the direction of nourishment. The kombucha feeds those who care for it — it returns tea. The model feeds on those who use it — and returns productivity that, in the end, discards the very data supplier. One goes from earth to body. The other goes from body to machine.</p>
+          <p>This project does not train a large, useful, commercializable model. It trains the opposite: a model whose only source of truth is a colony of bacteria and yeast in a glass jar. Nothing beyond that. A corpus of one kombucha. A learning that does not scale. A checkpoint that, even when saved, belongs to no one.</p>
+          <p class="project-emphasis">The work is about what we extract from what is alive, and what remains when life leaves.</p>
+        </section>
+
+        <section class="project-section project-spec">
+          <h2>How to follow along</h2>
+          <dl>
+            <dt>Camera</dt>
+            <dd>Raspberry Pi 3B + Camera Module v2 (IMX219, 8&nbsp;MP). Captures every 10 minutes.</dd>
+            <dt>Lighting</dt>
+            <dd>AC lamp switched by a relay (JQC-3FF-SD-Z module, driven by GPIO 4). On only during capture — between shots the SCOBY stays in the dark.</dd>
+            <dt>Current analysis</dt>
+            <dd>Average RGB per image, computed by a Python indexer running in Docker on the VPS, stored in SQLite, and served live here.</dd>
+            <dt>In development</dt>
+            <dd>Temperature (DS18B20), electret microphone for fermentation-bubble pickup, graphite electrodes + INA128 + ADS1115 for the bioelectric signal.</dd>
+            <dt>Sonification (planned)</dt>
+            <dd>SuperCollider non-real-time render each night, turning the day's bioelectric trace into an ambient piece published here alongside the photos.</dd>
+            <dt>Model</dt>
+            <dd>Small architecture, continuous training on this kombucha's own corpus, no cloud.</dd>
+            <dt>Code</dt>
+            <dd>Open at <a href="https://github.com/lucasvitti/peles-descartadas-matriz" target="_blank" rel="noopener">github.com/lucasvitti/peles-descartadas-matriz</a>.</dd>
+          </dl>
+        </section>
+
+        <section class="project-section project-refs">
+          <h2>References</h2>
+          <p>The <a href="https://www.behance.net/gallery/213203297/Zoogleia" target="_blank" rel="noopener">Zoogleia</a> project — conceptual reference and source of inspiration for this work.</p>
+        </section>
+
+        <section class="project-section project-credits">
+          <h2>Credits</h2>
+          <p>Concept and artistic curation: <strong>Augusto Batista (Guto)</strong></p>
+          <p>Engineering and data: <strong>Lucas Vitti</strong> (<a href="https://www.lucas.mat.br" target="_blank" rel="noopener">www.lucas.mat.br</a>)</p>
+        </section>
+      </article>
+    </div>
+
+    <!-- ─── Evolução view ─── -->
+    <div class="view" data-view="table" hidden>
+      <header>
+        <p class="sub" data-i18n="subtitle"></p>
+      </header>
+
+      <section class="controls">
+        <label for="date" data-i18n="dateLabel"></label>
+        <select id="date"></select>
+        <button id="reset" class="ghost" type="button" data-i18n="allBtn"></button>
+        <span class="count" id="count"></span>
+      </section>
+
+      <section class="table-wrap">
+        <table class="photos">
+          <thead>
+            <tr>
+              <th class="col-img"   data-i18n="colImage"></th>
+              <th class="col-time"  data-i18n="colTime"></th>
+              <th class="col-color" data-i18n="colColor"></th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+
+      <nav class="pager">
+        <button id="prev" type="button" disabled data-i18n="prevBtn"></button>
+        <span id="page-info"></span>
+        <button id="next" type="button" disabled data-i18n="nextBtn"></button>
+      </nav>
+    </div>
+
+    <!-- ─── Map view ─── -->
+    <div class="view" data-view="map" hidden>
+      <p class="map-help" data-i18n="mapHelp"></p>
+      <div class="colormap-wrap">
+        <div id="colormap" class="colormap"></div>
+      </div>
+    </div>
+
+    <p class="status" id="status"></p>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-prev"  id="lb-prev"  aria-label="Previous">&#8249;</button>
+    <button class="lb-next"  id="lb-next"  aria-label="Next">&#8250;</button>
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

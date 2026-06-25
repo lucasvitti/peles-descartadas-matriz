@@ -1,0 +1,38 @@
+[timelapse]
+# How many minutes between photos. Decimals fine (0.5 = 30 seconds).
+# Re-read before every shot; live edits take effect on the next cycle.
+interval_minutes = 15
+
+# Where photos go. ~ expands to the user's home dir. Created if missing.
+output_dir = ~/timelapse
+
+# Filename pattern: <prefix>_YYYYMMDD_HHMMSS.jpg
+filename_prefix = kombucha
+
+# Set to false to pause without stopping the service.
+enabled = true
+
+# --- Light control via relay ---
+# When true, the relay is driven before/after each capture:
+#   light on -> wait `light_warmup_seconds` -> shoot -> light off
+# Changing this requires `sudo systemctl restart timelapse.service`
+# (the GPIO pin is claimed once at startup).
+light_enabled = true
+
+# GPIO pin (BCM numbering) wired to the relay's IN pin.
+# GPIO 4 = physical pin 7. Idles HIGH at boot, safe for active-LOW relays.
+relay_gpio_pin = 4
+
+# Seconds between turning the light on and capturing. Gives the camera's
+# auto-exposure time to converge. 1-3s is typical.
+light_warmup_seconds = 2.0
+
+# Test your specific module empirically: if the lamp behaviour is INVERTED
+# (on when relay should be off, etc.), flip this. Despite a manufacturer
+# spec, some clones of JQC-3FF-SD-Z behave active-HIGH.
+relay_active_low = false
+
+# Rotate the camera output 180° (camera mounted upside down).
+# Applied via the camera's ISP — no CPU cost, no quality loss.
+# Changing this requires `sudo systemctl restart timelapse.service`.
+rotate_180 = false

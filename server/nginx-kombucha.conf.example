@@ -1,0 +1,30 @@
+# /etc/nginx/sites-available/<your-vhost>
+#
+# Replace `kombucha.lucas.mat.br` with your domain throughout.
+# After enabling, run `certbot --nginx -d <your-domain>` to add TLS + auto-renew.
+
+server {
+  listen 80;
+  server_name kombucha.lucas.mat.br;
+
+  root /var/www/kombucha.lucas.mat.br;
+  index index.html;
+
+  access_log /var/log/nginx/kombucha.access.log combined;
+  error_log  /var/log/nginx/kombucha.error.log warn;
+
+  # JSON indexes change every few minutes — no client caching.
+  location ~ ^/photos/(index\.json|all\.json|colormap\.json|by-date/.*\.json)$ {
+    add_header Cache-Control "no-cache";
+  }
+
+  # Photos themselves are timestamp-named (never change once written) — cache long.
+  location ~ ^/photos/.*\.jpg$ {
+    expires 30d;
+    add_header Cache-Control "public";
+  }
+
+  location / {
+    try_files $uri $uri/ =404;
+  }
+}

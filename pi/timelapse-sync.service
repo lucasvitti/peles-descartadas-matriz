@@ -1,0 +1,12 @@
+[Unit]
+Description=Sync timelapse photos to VPS
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=lucasvitti
+ExecStart=/home/lucasvitti/timelapse-cam/sync.sh
+# Don't spam the journal if it fails because we're offline; the timer will try again.
+StandardOutput=journal
+StandardError=journal
