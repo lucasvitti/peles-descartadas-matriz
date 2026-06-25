@@ -498,4 +498,4 @@ When `KOMBUCHA_DB` is absent (e.g. the other timelapse vhost), the regen falls b
 
 Drawing from the work *Peles Descartadas* (Guto, 2026) and from the [Zoogleia project](https://www.behance.net/gallery/213203297/Zoogleia) as conceptual reference.
 
-Code is MIT-licensed (see `LICENSE`). The artistic concept and the SCOBY itself belong to whoever happens to be holding the jar.
+Code is GPLv3-licensed (see `LICENSE`). The artistic concept and the SCOBY itself belong to whoever happens to be holding the jar.
